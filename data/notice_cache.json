@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T00:00:19.000644",
+  "fetched_at": "2026-12-01T06:00:50.559168",
   "data": {
     "응용생물학과": [
       {
@@ -800,6 +800,20 @@
     ],
     "생물환경화학과 / 화학과": [
       {
+        "title": "2026학년도 동계 CNU 학습동아리 모집",
+        "url": "https://bec.cnu.ac.kr/bec/notice/notice01.do?mode=view&articleNo=604681&article.offset=0&articleLimit=10",
+        "dept": "생물환경화학과",
+        "posted": "26.12.01",
+        "article_no": 604681
+      },
+      {
+        "title": "GMP품질관리(QA,QC) 실무교육 안내",
+        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604641&article.offset=0&articleLimit=10",
+        "dept": "화학과",
+        "posted": "26.12.01",
+        "article_no": 604641
+      },
+      {
         "title": "출석인정 관련 안내",
         "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604467&article.offset=0&articleLimit=10",
         "dept": "화학과",
@@ -884,13 +898,6 @@
         "article_no": 603956
       },
       {
-        "title": "[[국가장학금  신청]] 2027학년도 1학기 국가장학금 1차 신청 안내",
-        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=603889&article.offset=0&articleLimit=10",
-        "dept": "화학과",
-        "posted": "26.11.19",
-        "article_no": 603889
-      },
-      {
         "title": "2026년 사회적 장애인식개선 교육 이수 안내",
         "url": "https://bec.cnu.ac.kr/bec/notice/notice01.do?mode=view&articleNo=602863&article.offset=0&articleLimit=10",
         "dept": "생물환경화학과",
@@ -924,13 +931,6 @@
         "dept": "생물환경화학과",
         "posted": "26.10.26",
         "article_no": 601767
-      },
-      {
-        "title": "[두산연강재단] 2027년도 장학생 선발 안내",
-        "url": "https://bec.cnu.ac.kr/bec/notice/notice01.do?mode=view&articleNo=601351&article.offset=0&articleLimit=10",
-        "dept": "생물환경화학과",
-        "posted": "26.10.21",
-        "article_no": 601351
       },
       {
         "title": "2026학년도 제 2학기 미래설계상담 안내",
@@ -969,6 +969,13 @@
       }
     ],
     "생화학과 / 화학과": [
+      {
+        "title": "GMP품질관리(QA,QC) 실무교육 안내",
+        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604641&article.offset=0&articleLimit=10",
+        "dept": "화학과",
+        "posted": "26.12.01",
+        "article_no": 604641
+      },
       {
         "title": "출석인정 관련 안내",
         "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604467&article.offset=0&articleLimit=10",
@@ -1045,13 +1052,6 @@
         "dept": "화학과",
         "posted": "26.11.20",
         "article_no": 603979
-      },
-      {
-        "title": "[[국가장학금  신청]] 2027학년도 1학기 국가장학금 1차 신청 안내",
-        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=603889&article.offset=0&articleLimit=10",
-        "dept": "화학과",
-        "posted": "26.11.19",
-        "article_no": 603889
       },
       {
         "title": "2026년 국가우수장학금(이공계) 일시지원(한 학기 지원) 장학생 선발계획 안내",
@@ -1312,6 +1312,13 @@
     ],
     "응용화학공학과 / 화학과": [
       {
+        "title": "GMP품질관리(QA,QC) 실무교육 안내",
+        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604641&article.offset=0&articleLimit=10",
+        "dept": "화학과",
+        "posted": "26.12.01",
+        "article_no": 604641
+      },
+      {
         "title": "출석인정 관련 안내",
         "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604467&article.offset=0&articleLimit=10",
         "dept": "화학과",
@@ -1387,13 +1394,6 @@
         "dept": "화학과",
         "posted": "26.11.20",
         "article_no": 603979
-      },
-      {
-        "title": "[[국가장학금  신청]] 2027학년도 1학기 국가장학금 1차 신청 안내",
-        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=603889&article.offset=0&articleLimit=10",
-        "dept": "화학과",
-        "posted": "26.11.19",
-        "article_no": 603889
       },
       {
         "title": "2026학년도 동기 계절학기 수강료 납부 안내",
@@ -1568,6 +1568,13 @@
     ],
     "화학과": [
       {
+        "title": "GMP품질관리(QA,QC) 실무교육 안내",
+        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604641&article.offset=0&articleLimit=10",
+        "dept": "화학과",
+        "posted": "26.12.01",
+        "article_no": 604641
+      },
+      {
         "title": "출석인정 관련 안내",
         "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604467&article.offset=0&articleLimit=10",
         "dept": "화학과",
@@ -1643,13 +1650,6 @@
         "dept": "화학과",
         "posted": "26.11.20",
         "article_no": 603979
-      },
-      {
-        "title": "[[국가장학금  신청]] 2027학년도 1학기 국가장학금 1차 신청 안내",
-        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=603889&article.offset=0&articleLimit=10",
-        "dept": "화학과",
-        "posted": "26.11.19",
-        "article_no": 603889
       }
     ],
     "토목공학과": [
@@ -1984,6 +1984,13 @@
     ],
     "사범대학 화학공학교육과 / 화학과": [
       {
+        "title": "GMP품질관리(QA,QC) 실무교육 안내",
+        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604641&article.offset=0&articleLimit=10",
+        "dept": "화학과",
+        "posted": "26.12.01",
+        "article_no": 604641
+      },
+      {
         "title": "출석인정 관련 안내",
         "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604467&article.offset=0&articleLimit=10",
         "dept": "화학과",
@@ -2073,13 +2080,6 @@
         "dept": "사범대학 화학공학교육과",
         "posted": "26.11.19",
         "article_no": 603927
-      },
-      {
-        "title": "[[국가장학금  신청]] 2027학년도 1학기 국가장학금 1차 신청 안내",
-        "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=603889&article.offset=0&articleLimit=10",
-        "dept": "화학과",
-        "posted": "26.11.19",
-        "article_no": 603889
       },
       {
         "title": "2027학년도 제1학기 조기수업(현장실습) 운영 안내",
@@ -2226,10 +2226,10 @@
     ],
     "컴퓨터인공지능학부": [
       {
-        "title": "「2026년 학생 AI역량평가 프로그램」참여 안내",
+        "title": "「2026년 학생 AI역량평가 프로그램」참여 안내 (참여신청: '26.12.3.(목) 14:00까지)\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t(1)",
         "url": "https://computer.cnu.ac.kr/computer/notice/notice.do?mode=view&articleNo=604614&article.offset=0&articleLimit=10",
         "dept": "컴퓨터인공지능학부",
-        "posted": "26.11.30",
+        "posted": "26.12.3",
         "article_no": 604614
       },
       {
@@ -3326,6 +3326,20 @@
     ],
     "전기공학과": [
       {
+        "title": "2026학년도 제2학기 정기휴업에 따른 보충강의 지정일 안내",
+        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604683&article.offset=0&articleLimit=10",
+        "dept": "전기공학과",
+        "posted": "26.12.01",
+        "article_no": 604683
+      },
+      {
+        "title": "나정효교수님 미래설계상담 2차 일정 안내",
+        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604666&article.offset=0&articleLimit=10",
+        "dept": "전기공학과",
+        "posted": "26.12.01",
+        "article_no": 604666
+      },
+      {
         "title": "최장영 교수님 미래설계상담 1차 일정 안내",
         "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604579&article.offset=0&articleLimit=10",
         "dept": "전기공학과",
@@ -3352,20 +3366,6 @@
         "dept": "전기공학과",
         "posted": "26.11.19",
         "article_no": 603872
-      },
-      {
-        "title": "2026학년도 전기 졸업논문 제출 안내",
-        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=603869&article.offset=0&articleLimit=10",
-        "dept": "전기공학과",
-        "posted": "26.11.19",
-        "article_no": 603869
-      },
-      {
-        "title": "대학 통합 재추진 관련 구성원 소통부스 운영 안내",
-        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=603868&article.offset=0&articleLimit=10",
-        "dept": "전기공학과",
-        "posted": "26.11.19",
-        "article_no": 603868
       },
       {
         "title": "2026.2학기 미래설계상담 교과목 상담 교수님 배정 명단 안내",
@@ -4772,6 +4772,20 @@
     ],
     "기계공학부": [
       {
+        "title": "2026-2학기 캡스톤디자인(창의종합설계) 결과보고서 제출 안내",
+        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604682&article.offset=0&articleLimit=10",
+        "dept": "기계공학부",
+        "posted": "26.12.01",
+        "article_no": 604682
+      },
+      {
+        "title": "2026 창의설계 경진대회 최종 심사 결과 안내 및 통장사본 제출 안내",
+        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604660&article.offset=0&articleLimit=10",
+        "dept": "기계공학부",
+        "posted": "26.12.01",
+        "article_no": 604660
+      },
+      {
         "title": "2026학년도 전기(2027년 2월) 학부 졸업논문 제출 안내",
         "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604533&article.offset=0&articleLimit=10",
         "dept": "기계공학부",
@@ -4826,20 +4840,6 @@
         "dept": "기계공학부",
         "posted": "26.11.23",
         "article_no": 604017
-      },
-      {
-        "title": "2026학년도 해외 인턴십-인텔(말레이시아)",
-        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=603718&article.offset=0&articleLimit=10",
-        "dept": "기계공학부",
-        "posted": "26.11.17",
-        "article_no": 603718
-      },
-      {
-        "title": "2026-2학기 6-7학기 교과이수지도 안내",
-        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=603231&article.offset=0&articleLimit=10",
-        "dept": "기계공학부",
-        "posted": "26.11.10",
-        "article_no": 603231
       },
       {
         "title": "2026학년도 제2학기 학생 출석인정 신청  안내",
@@ -4953,6 +4953,20 @@
     ],
     "사범대학 기계공학교육과 / 기계공학부": [
       {
+        "title": "2026-2학기 캡스톤디자인(창의종합설계) 결과보고서 제출 안내",
+        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604682&article.offset=0&articleLimit=10",
+        "dept": "기계공학부",
+        "posted": "26.12.01",
+        "article_no": 604682
+      },
+      {
+        "title": "2026 창의설계 경진대회 최종 심사 결과 안내 및 통장사본 제출 안내",
+        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604660&article.offset=0&articleLimit=10",
+        "dept": "기계공학부",
+        "posted": "26.12.01",
+        "article_no": 604660
+      },
+      {
         "title": "2026학년도 전기(2027년 2월) 학부 졸업논문 제출 안내",
         "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604533&article.offset=0&articleLimit=10",
         "dept": "기계공학부",
@@ -5037,25 +5051,11 @@
         "article_no": 603966
       },
       {
-        "title": "2026학년도 해외 인턴십-인텔(말레이시아)",
-        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=603718&article.offset=0&articleLimit=10",
-        "dept": "기계공학부",
-        "posted": "26.11.17",
-        "article_no": 603718
-      },
-      {
         "title": "2026학년도 동기 계절학기 수강료 납부 안내",
         "url": "https://mmee.cnu.ac.kr/mmee/notice/notice.do?mode=view&articleNo=603533&article.offset=0&articleLimit=10",
         "dept": "사범대학 기계공학교육과",
         "posted": "26.11.13",
         "article_no": 603533
-      },
-      {
-        "title": "2026-2학기 6-7학기 교과이수지도 안내",
-        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=603231&article.offset=0&articleLimit=10",
-        "dept": "기계공학부",
-        "posted": "26.11.10",
-        "article_no": 603231
       },
       {
         "title": "2026학년도 2학기 교육봉사활동 결과 보고서 제출 안내 (기한 : 2026. 12. 10.(목) 까지)",
@@ -5388,6 +5388,27 @@
     ],
     "해양환경과학과": [
       {
+        "title": "[홍보] 유튜브 홍보 동영상 공모전 시행 안내",
+        "url": "https://ocean.cnu.ac.kr/ocean/community/notice.do?mode=view&articleNo=604663&article.offset=0&articleLimit=10",
+        "dept": "해양환경과학과",
+        "posted": "26.12.01",
+        "article_no": 604663
+      },
+      {
+        "title": "[홍보] 「2026학년도 겨울 계절학기 특별 파견 학생 모집(영국 울버햄튼대학)」",
+        "url": "https://ocean.cnu.ac.kr/ocean/community/notice.do?mode=view&articleNo=604655&article.offset=0&articleLimit=10",
+        "dept": "해양환경과학과",
+        "posted": "26.12.01",
+        "article_no": 604655
+      },
+      {
+        "title": "[홍보] 「대학원 선배와 함께하는 진로·연구 간담회」개최 안내",
+        "url": "https://ocean.cnu.ac.kr/ocean/community/notice.do?mode=view&articleNo=604653&article.offset=0&articleLimit=10",
+        "dept": "해양환경과학과",
+        "posted": "26.12.01",
+        "article_no": 604653
+      },
+      {
         "title": "2026학년도 동기 계절학기 수강료 추가 납부 안내",
         "url": "https://ocean.cnu.ac.kr/ocean/community/bachelor.do?mode=view&articleNo=604521&article.offset=0&articleLimit=10",
         "dept": "해양환경과학과",
@@ -5486,32 +5507,11 @@
         "article_no": 600891
       },
       {
-        "title": "[홍보] [국립대학육성사업] 「2026 지속가능 인재 양성 디지털 실천동아리」  모집  안내",
-        "url": "https://ocean.cnu.ac.kr/ocean/community/notice.do?mode=view&articleNo=600703&article.offset=0&articleLimit=10",
-        "dept": "해양환경과학과",
-        "posted": "26.10.13",
-        "article_no": 600703
-      },
-      {
-        "title": "[홍보] [거점특화 CNU-WITH] 2026년 하반기 글로벌 취업역량강화 프로그램 안내",
-        "url": "https://ocean.cnu.ac.kr/ocean/community/notice.do?mode=view&articleNo=600700&article.offset=0&articleLimit=10",
-        "dept": "해양환경과학과",
-        "posted": "26.10.13",
-        "article_no": 600700
-      },
-      {
         "title": "2026학년도 전기 졸업예정자 졸업논문(졸업시험 등) 시행계획 안내",
         "url": "https://ocean.cnu.ac.kr/ocean/community/bachelor.do?mode=view&articleNo=600576&article.offset=0&articleLimit=10",
         "dept": "해양환경과학과",
         "posted": "26.10.12",
         "article_no": 600576
-      },
-      {
-        "title": "[홍보] 2026학년도 2학기 「CNU 미래대화」 안내",
-        "url": "https://ocean.cnu.ac.kr/ocean/community/notice.do?mode=view&articleNo=600166&article.offset=0&articleLimit=10",
-        "dept": "해양환경과학과",
-        "posted": "26.10.06",
-        "article_no": 600166
       },
       {
         "title": "2026학년도 제2학기「미래설계상담」교과목 상담신청 안내",
@@ -6132,6 +6132,13 @@
     ],
     "국가안보융합학부": [
       {
+        "title": "[국토안보학전공] 2027학년도 정시모집 모집요강 카드 뉴스",
+        "url": "https://soins.cnu.ac.kr/soins/admissions/admissions-notice.do?mode=view&articleNo=604675&article.offset=0&articleLimit=10",
+        "dept": "국가안보융합학부",
+        "posted": "26.12.01",
+        "article_no": 604675
+      },
+      {
         "title": "2027학년도 대학입학전형 수시모집 국가안보융합학부 2단계 전형 대상자 발표",
         "url": "https://soins.cnu.ac.kr/soins/admissions/admissions-notice.do?mode=view&articleNo=601620&article.offset=0&articleLimit=10",
         "dept": "국가안보융합학부",
@@ -6193,13 +6200,6 @@
         "dept": "국가안보융합학부",
         "posted": "25.07.09",
         "article_no": 554993
-      },
-      {
-        "title": "[국토안보학전공] 2026학년도 수시모집 모집요강 카드 뉴스",
-        "url": "https://soins.cnu.ac.kr/soins/admissions/admissions-notice.do?mode=view&articleNo=552722&article.offset=0&articleLimit=10",
-        "dept": "국가안보융합학부",
-        "posted": "25.06.13",
-        "article_no": 552722
       }
     ],
     "스포츠과학과": [
