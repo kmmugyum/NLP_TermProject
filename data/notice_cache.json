@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T18:00:19.713529",
+  "fetched_at": "2026-12-01T00:00:19.000644",
   "data": {
     "응용생물학과": [
       {
@@ -3642,6 +3642,27 @@
     ],
     "공과대학 환경공학과 / 공과대학": [
       {
+        "title": "[기간 연장] 2026년 충남대학교 진로취업 서비스 향상을 위한 실태조사",
+        "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604637&article.offset=0&articleLimit=10",
+        "dept": "공과대학 환경공학과",
+        "posted": "26.12.01",
+        "article_no": 604637
+      },
+      {
+        "title": "멀티 LLM 서비스 만족도 조사 참여 요청",
+        "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604636&article.offset=0&articleLimit=10",
+        "dept": "공과대학 환경공학과",
+        "posted": "26.12.01",
+        "article_no": 604636
+      },
+      {
+        "title": "[글로컬대학사업] GMP 품질관리(QA·QC) 실무교육과정 안내",
+        "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604633&article.offset=0&articleLimit=10",
+        "dept": "공과대학 환경공학과",
+        "posted": "26.12.01",
+        "article_no": 604633
+      },
+      {
         "title": "2026학년도 2학기 정기휴업에 따른 보충강의 지정일 안내",
         "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604598&article.offset=0&articleLimit=10",
         "dept": "공과대학 환경공학과",
@@ -3689,27 +3710,6 @@
         "dept": "공과대학 환경공학과",
         "posted": "26.11.27",
         "article_no": 604548
-      },
-      {
-        "title": "2026학년도 동기 계절학기 수강료 추가 납부 안내",
-        "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604547&article.offset=0&articleLimit=10",
-        "dept": "공과대학 환경공학과",
-        "posted": "26.11.27",
-        "article_no": 604547
-      },
-      {
-        "title": "2026학년도 겨울 계절학기 특별 파견 학생 모집(영국 울버햄튼대학) 안내",
-        "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604545&article.offset=0&articleLimit=10",
-        "dept": "공과대학 환경공학과",
-        "posted": "26.11.27",
-        "article_no": 604545
-      },
-      {
-        "title": "「2026 로컬챌린지 AI 메이커캠프」안내",
-        "url": "https://envi.cnu.ac.kr/envi/board/notice.do?mode=view&articleNo=604544&article.offset=0&articleLimit=10",
-        "dept": "공과대학 환경공학과",
-        "posted": "26.11.27",
-        "article_no": 604544
       },
       {
         "title": "필전 2026-조선 백일장",
