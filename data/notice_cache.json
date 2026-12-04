@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T06:00:37.376593",
+  "fetched_at": "2026-12-04T12:00:18.031766",
   "data": {
     "응용생물학과": [
       {
@@ -161,6 +161,13 @@
     ],
     "농업경제학과 / 경제학과": [
       {
+        "title": "[장학] 2026학년도 제2학기 국가근로장학생 선발(학과사무실 근무, 4명, 신청기한 12.9.23:59까지)",
+        "url": "https://economics.cnu.ac.kr/economic/notice/notice.do?mode=view&articleNo=605030&article.offset=0&articleLimit=10",
+        "dept": "경제학과",
+        "posted": "12.9.23",
+        "article_no": 605030
+      },
+      {
         "title": "[앵커사업단] 2026 한일 대학생 공동 지역혁신 프로젝트 공고 안내",
         "url": "https://economics.cnu.ac.kr/economic/notice/notice.do?mode=view&articleNo=604985&article.offset=0&articleLimit=10",
         "dept": "경제학과",
@@ -180,13 +187,6 @@
         "dept": "경제학과",
         "posted": "26.12.03",
         "article_no": 604934
-      },
-      {
-        "title": "[기타] 2026학년도 국제동기계절학기(WILL) 초청학생 도우미 선발 안내",
-        "url": "https://economics.cnu.ac.kr/economic/notice/notice.do?mode=view&articleNo=604920&article.offset=0&articleLimit=10",
-        "dept": "경제학과",
-        "posted": "26.12.03",
-        "article_no": 604920
       },
       {
         "title": "[장학] 2027학년도 1학기 국가장학금 1차 신청 안내(신입생 국가장학금 신청 필수)",
@@ -1647,6 +1647,13 @@
     ],
     "토목공학과": [
       {
+        "title": "[장학][운해장학재단] 2027학년도 제14기 운해장학생 신청 안내",
+        "url": "https://civileng.cnu.ac.kr/civil/undergrad/notice.do?mode=view&articleNo=605038&article.offset=0&articleLimit=10",
+        "dept": "토목공학과",
+        "posted": "26.12.04",
+        "article_no": 605038
+      },
+      {
         "title": "2026학년도 동기 계절학기 수강료 추가 납부 안내",
         "url": "https://civileng.cnu.ac.kr/civil/undergrad/notice.do?mode=view&articleNo=604374&article.offset=0&articleLimit=10",
         "dept": "토목공학과",
@@ -1680,13 +1687,6 @@
         "dept": "토목공학과",
         "posted": "26.11.12",
         "article_no": 603420
-      },
-      {
-        "title": "[국립대학육성사업] 교외경진대회 참가 지원 안내",
-        "url": "https://civileng.cnu.ac.kr/civil/undergrad/notice.do?mode=view&articleNo=602560&article.offset=0&articleLimit=10",
-        "dept": "토목공학과",
-        "posted": "26.11.03",
-        "article_no": 602560
       },
       {
         "title": "★이수면제 교과목(화학개론실험,물리학실험2,기초통계입문,프로그래밍언어) 안내",
@@ -1977,6 +1977,13 @@
     ],
     "사범대학 화학공학교육과 / 화학과": [
       {
+        "title": "2026학년도 2학기 국가장학금 Ⅱ유형 선발계획 안내",
+        "url": "https://cnucee.cnu.ac.kr/cnucee/notice/notice.do?mode=view&articleNo=605046&article.offset=0&articleLimit=10",
+        "dept": "사범대학 화학공학교육과",
+        "posted": "26.12.04",
+        "article_no": 605046
+      },
+      {
         "title": "[[필독]] 2026학년도 2학기 국가장학금 Ⅱ유형 선발계획 안내",
         "url": "https://chem.cnu.ac.kr/chem/undergrad/notice.do?mode=view&articleNo=604987&article.offset=0&articleLimit=10",
         "dept": "화학과",
@@ -2122,13 +2129,6 @@
         "dept": "사범대학 화학공학교육과",
         "posted": "26.11.04",
         "article_no": 602668
-      },
-      {
-        "title": "2026년 CNU 생명지킴이 양성 온라인 교육 홍보",
-        "url": "https://cnucee.cnu.ac.kr/cnucee/notice/notice.do?mode=view&articleNo=602083&article.offset=0&articleLimit=10",
-        "dept": "사범대학 화학공학교육과",
-        "posted": "26.10.28",
-        "article_no": 602083
       },
       {
         "title": "입학년도별 졸업 및 무시험검정 자격 취득 요건 안내",
@@ -2777,6 +2777,13 @@
     ],
     "경제학과": [
       {
+        "title": "[장학] 2026학년도 제2학기 국가근로장학생 선발(학과사무실 근무, 4명, 신청기한 12.9.23:59까지)",
+        "url": "https://economics.cnu.ac.kr/economic/notice/notice.do?mode=view&articleNo=605030&article.offset=0&articleLimit=10",
+        "dept": "경제학과",
+        "posted": "12.9.23",
+        "article_no": 605030
+      },
+      {
         "title": "[앵커사업단] 2026 한일 대학생 공동 지역혁신 프로젝트 공고 안내",
         "url": "https://economics.cnu.ac.kr/economic/notice/notice.do?mode=view&articleNo=604985&article.offset=0&articleLimit=10",
         "dept": "경제학과",
@@ -2796,13 +2803,6 @@
         "dept": "경제학과",
         "posted": "26.12.03",
         "article_no": 604934
-      },
-      {
-        "title": "[기타] 2026학년도 국제동기계절학기(WILL) 초청학생 도우미 선발 안내",
-        "url": "https://economics.cnu.ac.kr/economic/notice/notice.do?mode=view&articleNo=604920&article.offset=0&articleLimit=10",
-        "dept": "경제학과",
-        "posted": "26.12.03",
-        "article_no": 604920
       },
       {
         "title": "[장학] 2027학년도 1학기 국가장학금 1차 신청 안내(신입생 국가장학금 신청 필수)",
@@ -3319,6 +3319,27 @@
     ],
     "전기공학과": [
       {
+        "title": "김형준 교수님 미래설계상담 2차 일정 안내",
+        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=605039&article.offset=0&articleLimit=10",
+        "dept": "전기공학과",
+        "posted": "26.12.04",
+        "article_no": 605039
+      },
+      {
+        "title": "시험 부정행위(AI 활용 포함) 관련 유의사항 안내",
+        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=605031&article.offset=0&articleLimit=10",
+        "dept": "전기공학과",
+        "posted": "26.12.04",
+        "article_no": 605031
+      },
+      {
+        "title": "2026학년도 제2학기 시험운영 및 부정행위(AI 활용 등)  유의사항 안내",
+        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=605029&article.offset=0&articleLimit=10",
+        "dept": "전기공학과",
+        "posted": "26.12.04",
+        "article_no": 605029
+      },
+      {
         "title": "윤익재 교수님 미래설계상담 1차 일정 안내",
         "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604897&article.offset=0&articleLimit=10",
         "dept": "전기공학과",
@@ -3338,27 +3359,6 @@
         "dept": "전기공학과",
         "posted": "26.12.01",
         "article_no": 604666
-      },
-      {
-        "title": "최장영 교수님 미래설계상담 1차 일정 안내",
-        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604579&article.offset=0&articleLimit=10",
-        "dept": "전기공학과",
-        "posted": "26.11.30",
-        "article_no": 604579
-      },
-      {
-        "title": "통합 관련 핵심 질의응답자료 홍보 안내",
-        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604520&article.offset=0&articleLimit=10",
-        "dept": "전기공학과",
-        "posted": "26.11.27",
-        "article_no": 604520
-      },
-      {
-        "title": "충남대학교-국립공주대학교 통합신청서 열람 일정 및 방법 안내",
-        "url": "https://elec.cnu.ac.kr/elec/notice/notice-under.do?mode=view&articleNo=604250&article.offset=0&articleLimit=10",
-        "dept": "전기공학과",
-        "posted": "26.11.25",
-        "article_no": 604250
       },
       {
         "title": "2026.2학기 미래설계상담 교과목 상담 교수님 배정 명단 안내",
@@ -4765,6 +4765,13 @@
     ],
     "기계공학부": [
       {
+        "title": "[앵커사업단]2026 한·일 대학생 공동 지역혁신 프로젝트 안내",
+        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=605053&article.offset=0&articleLimit=10",
+        "dept": "기계공학부",
+        "posted": "26.12.04",
+        "article_no": 605053
+      },
+      {
         "title": "2026학년도 제3회 CTL 전참시(전지적 참여자 시점) 참여 안내",
         "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=605026&article.offset=0&articleLimit=10",
         "dept": "기계공학부",
@@ -4826,13 +4833,6 @@
         "dept": "기계공학부",
         "posted": "26.11.24",
         "article_no": 604189
-      },
-      {
-        "title": "(수정) 2026 창의설계 경진대회 2차 발표 심사 안내",
-        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604180&article.offset=0&articleLimit=10",
-        "dept": "기계공학부",
-        "posted": "26.11.24",
-        "article_no": 604180
       },
       {
         "title": "2026학년도 제2학기 학생 출석인정 신청  안내",
@@ -4946,6 +4946,13 @@
     ],
     "사범대학 기계공학교육과 / 기계공학부": [
       {
+        "title": "[앵커사업단]2026 한·일 대학생 공동 지역혁신 프로젝트 안내",
+        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=605053&article.offset=0&articleLimit=10",
+        "dept": "기계공학부",
+        "posted": "26.12.04",
+        "article_no": 605053
+      },
+      {
         "title": "2026학년도 제3회 CTL 전참시(전지적 참여자 시점) 참여 안내",
         "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=605026&article.offset=0&articleLimit=10",
         "dept": "기계공학부",
@@ -5042,13 +5049,6 @@
         "dept": "기계공학부",
         "posted": "26.11.24",
         "article_no": 604189
-      },
-      {
-        "title": "(수정) 2026 창의설계 경진대회 2차 발표 심사 안내",
-        "url": "https://me.cnu.ac.kr/me/news/notice01.do?mode=view&articleNo=604180&article.offset=0&articleLimit=10",
-        "dept": "기계공학부",
-        "posted": "26.11.24",
-        "article_no": 604180
       },
       {
         "title": "2026학년도 동계방학 학생생활관 입주 신청 안내",
@@ -6576,32 +6576,32 @@
     ],
     "무역학과": [
       {
-        "title": "[안내] 2026학년도 동계방학 중 국립공주대학교 공주캠퍼스 학생생활관 입실신청 안내",
-        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=604719&article.offset=0&articleLimit=10",
+        "title": "[무역학과] 2026학년도 국제동기계절학기(WILL) 초청학생 도우미 선발",
+        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=605059&article.offset=0&articleLimit=10",
         "dept": "무역학과",
-        "posted": "26.12.01",
-        "article_no": 604719
+        "posted": "26.12.04",
+        "article_no": 605059
       },
       {
-        "title": "[안내] 2026학년도 동계 CNU 학습동아리 모집",
-        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=604718&article.offset=0&articleLimit=10",
+        "title": "[안내] 2026학년도 2학기 국가장학금 Ⅱ유형 선발계획 안내",
+        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=605058&article.offset=0&articleLimit=10",
         "dept": "무역학과",
-        "posted": "26.12.01",
-        "article_no": 604718
+        "posted": "26.12.04",
+        "article_no": 605058
       },
       {
-        "title": "[안내] 인재개발원 12월 1주차 우수인재 추천 안내",
-        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=604626&article.offset=0&articleLimit=10",
+        "title": "[안내] 「BGF리테일 동계 채용연계형 인턴 채용상담회」",
+        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=605056&article.offset=0&articleLimit=10",
         "dept": "무역학과",
-        "posted": "26.11.30",
-        "article_no": 604626
+        "posted": "26.12.04",
+        "article_no": 605056
       },
       {
-        "title": "[안내] 대전교육서포터즈단 대학생(겨울방학) 재능기부(봉사활동) 희망자 모집 안내",
-        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=604625&article.offset=0&articleLimit=10",
+        "title": "[안내] [앵커사업단] 2026 한·일 대학생 공동 지역혁신 프로젝트 공고 안내",
+        "url": "https://trade.cnu.ac.kr/trade/community/notice.do?mode=view&articleNo=605055&article.offset=0&articleLimit=10",
         "dept": "무역학과",
-        "posted": "26.11.30",
-        "article_no": 604625
+        "posted": "26.12.04",
+        "article_no": 605055
       },
       {
         "title": "[안내] 2026학년도 무역학과 학술경진대회 안내",
